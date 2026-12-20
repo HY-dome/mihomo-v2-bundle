@@ -34,6 +34,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml
     path: ./providers/cfmem.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -45,6 +46,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml
     path: ./providers/clashmeta.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -56,6 +58,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashnode.yaml
     path: ./providers/clashnode.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -67,6 +70,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashstair.yaml
     path: ./providers/clashstair.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -78,6 +82,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml
     path: ./providers/datiya.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -89,6 +94,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/freeclashnode.yaml
     path: ./providers/freeclashnode.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -100,6 +106,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml
     path: ./providers/fxrj.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -111,6 +118,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.yaml
     path: ./providers/nodev2ray.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -122,6 +130,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/oneclash.yaml
     path: ./providers/oneclash.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -133,6 +142,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.yaml
     path: ./providers/yudou.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -144,6 +154,7 @@ proxy-providers:
     url: https://735754647.github.io/Free-Nodes/clash.yaml
     path: ./providers/freenodes-735.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -155,6 +166,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml
     path: ./providers/cmfa-merged.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -166,6 +178,7 @@ proxy-providers:
     url: https://raw.githubusercontent.com/Agumuzi/crhopper/main/CR-Hopper.yaml
     path: ./providers/cr-hopper.yaml
     interval: 3600
+    exclude-filter: "(?i)(过期|到期|剩余|流量|官网|订阅|重置|套餐|客服|群|广告|禁止|失效|失联|通知|剩余流量|到期时间)"
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
@@ -192,6 +205,7 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
+  lazy: true
 - name: 🌍 手动选择
   type: select
   proxies:
