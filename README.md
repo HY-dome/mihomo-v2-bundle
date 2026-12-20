@@ -7,7 +7,7 @@
 ## 功能
 - 规则模式：中国大陆常见域名及中国大陆 IP 直连，其余流量默认走自动选择。
 - YouTube、Netflix、Telegram 分别设有独立策略组。
-- 汇总 10 个 Barabama/FreeNodes 公开 YAML 来源；提供器每小时更新。
+- 汇总 13 个公开来源：Barabama/FreeNodes 的 10 个 YAML 文件，加上 3 个补充订阅源（见「节点来源」）；提供器每小时更新。
 - 提供器健康检查每 5 分钟；自动选择组每 5 分钟测速。
 - 默认仅监听本机，`allow-lan: false`。
 
@@ -50,27 +50,43 @@ https://github.com/HY-dome/mihomo-v2-bundle/raw/main/config.yaml
 以上前 7 个均基于 Mihomo（Clash.Meta）内核、开源免费；Stash 为闭源付费客户端，可导入 Clash 系配置但不使用 Mihomo 内核。
 
 ## 节点来源
-https://github.com/Barabama/FreeNodes
 
-公开源会变化，某些 URL 可能失效、返回空列表或格式不兼容。若某个提供器报错，可从 `proxy-providers` 删除该项，并从自动选择组的 `use` 列表同步删除同名项。
+Barabama/FreeNodes 提供的 10 个 YAML 文件：
+
+- [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes)：`cfmem` · `clashmeta` · `clashnode` · `clashstair` · `datiya` · `freeclashnode` · `fxrj` · `nodev2ray` · `oneclash` · `yudou`
+
+补充订阅源（完整 Clash 配置，作为 proxy-provider 引入，仅取其 `proxies`）：
+
+| provider | 上游地址 | 作者 / 项目 |
+| --- | --- | --- |
+| `freenodes-735` | [735754647.github.io/Free-Nodes/clash.yaml](https://735754647.github.io/Free-Nodes/clash.yaml) | [735754647/Free-Nodes](https://github.com/735754647/Free-Nodes) |
+| `cmfa-merged` | [Komeiji6/Clash-config/cmfa-merged-config.yaml](https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml) | [Komeiji6/Clash-config](https://github.com/Komeiji6/Clash-config) |
+| `cr-hopper` | [Agumuzi/crhopper/CR-Hopper.yaml](https://raw.githubusercontent.com/Agumuzi/crhopper/main/CR-Hopper.yaml) | [Agumuzi/crhopper](https://github.com/Agumuzi/crhopper) |
+
+公开源会变化，某些 URL 可能失效、返回空列表或格式不兼容。若某个提供器报错，可从 `proxy-providers` 删除该项，并从自动选择组的 `use` 列表同步删除同名项。上表三个源是完整配置文件（含自己的策略组与规则），本配置只取其中的 `proxies`，不继承其规则。
 
 ## 安全提醒
 免费节点由第三方运营，无法保证身份、日志政策、稳定性或安全性。不要使用免费节点登录网银、交易所、支付账户，也不要处理钱包私钥或助记词。默认关闭局域网共享以降低暴露风险。
 
 ## 兼容与验证
-本配置面向 Mihomo 内核，不保证兼容旧版 Clash。已检查 YAML 可解析且所有 provider 均被自动选择组引用；未在此环境启动 Mihomo 核心，也未进行真实连通性、流媒体解锁或安全测试。域名规则不能保证 Netflix 地区内容解锁。
+本配置面向 Mihomo 内核，不保证兼容旧版 Clash。已用 Mihomo Meta v1.19.35 执行 `mihomo -t` 配置测试并通过；把 13 个 provider 预先下载为本地文件后实际启动内核，13 个提供器全部加载成功（合计约 21798 个节点，无重复名报错）。未做真实连通性、测速、流媒体解锁或安全测试，域名规则不能保证 Netflix 地区内容解锁。
 
 ## 🙏 上游来源与特别致谢（Credits & Acknowledgements）
 
 本项目在免费节点数据整合方面使用了以下公开上游来源：
 
 - [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes)
+- [735754647/Free-Nodes](https://github.com/735754647/Free-Nodes)
+- [Komeiji6/Clash-config](https://github.com/Komeiji6/Clash-config)
+- [Agumuzi/crhopper](https://github.com/Agumuzi/crhopper)
 
 感谢项目作者、维护者及所有节点数据贡献者，在公开节点收集、整理、更新和分享方面所作出的工作。
 
 本项目引用的上游数据文件包括：
 
-`cfmem` · `clashmeta` · `clashnode` · `clashstair` · `datiya` · `freeclashnode` · `fxrj` · `nodev2ray` · `oneclash` · `yudou`
+`cfmem` · `clashmeta` · `clashnode` · `clashstair` · `datiya` · `freeclashnode` · `fxrj` · `nodev2ray` · `oneclash` · `yudou` · `freenodes-735`（clash.yaml） · `cmfa-merged`（cmfa-merged-config.yaml） · `cr-hopper`（CR-Hopper.yaml）
+
+其中三个补充订阅源需单独说明：它们本身是完整的 Clash/Mihomo 配置（带自己的策略组、规则与 DNS 设定），本项目仅以 proxy-provider 形式取用其中的 `proxies` 列表，不复制、不改写其规则，也不声称对其节点质量或可用性负责。感谢 [735754647](https://github.com/735754647)、[Komeiji6](https://github.com/Komeiji6)、[Agumuzi](https://github.com/Agumuzi) 持续整理并公开这些节点数据。
 
 感谢所有开源贡献者的无私分享！
 
