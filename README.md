@@ -27,3 +27,23 @@ https://github.com/Barabama/FreeNodes
 
 ## 兼容与验证
 本配置面向 Mihomo 内核，不保证兼容旧版 Clash。已检查 YAML 可解析且所有 provider 均被自动选择组引用；未在此环境启动 Mihomo 核心，也未进行真实连通性、流媒体解锁或安全测试。域名规则不能保证 Netflix 地区内容解锁。
+
+## 🙏 上游来源与特别致谢（Credits & Acknowledgements）
+
+本项目在免费节点数据整合方面使用了以下公开上游来源：
+
+- [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes)
+
+感谢项目作者、维护者及所有节点数据贡献者，在公开节点收集、整理、更新和分享方面所作出的工作。
+
+本项目引用的上游数据文件包括：
+
+`cfmem` · `clashmeta` · `clashnode` · `clashstair` · `datiya` · `freeclashnode` · `fxrj` · `nodev2ray` · `oneclash` · `yudou`
+
+感谢所有开源贡献者的无私分享！
+
+本项目仅对公开来源进行配置整合与规则分流，不宣称拥有上游节点、服务器或相关服务。上游数据的版权、许可及使用条件以各原始项目说明为准。
+
+如上游作者认为引用信息需要调整，请通过项目 Issues 联系维护者，我们将及时处理。
+
+> Respect the upstream. Give credit to the creators. Keep open source collaborative.
