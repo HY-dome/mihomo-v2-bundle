@@ -12,10 +12,25 @@
 - 默认仅监听本机，`allow-lan: false`。
 
 ## 导入步骤
-1. 安装支持 Mihomo 内核的客户端。
+1. 安装支持 Mihomo 内核的客户端，常用客户端见下方「常用客户端」。
 2. 导入 `config.yaml`。
 3. 首次启动等待提供器下载节点。
 4. 选择 `🚀 自动选择`，或分别调整 YouTube、Netflix、Telegram 策略组。
+
+## 常用客户端
+
+| 客户端 | 平台 | 链接 |
+| --- | --- | --- |
+| Clash Verge Rev | Windows / macOS / Linux | [github.com/clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) |
+| Mihomo Party | Windows / macOS / Linux | [github.com/mihomo-party-org/mihomo-party](https://github.com/mihomo-party-org/mihomo-party) |
+| FlClash | Windows / macOS / Linux / Android | [github.com/chen08209/FlClash](https://github.com/chen08209/FlClash) |
+| Clash Nyanpasu | Windows / macOS / Linux | [github.com/libnyanpasu/clash-nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) |
+| ClashX Meta | macOS | [github.com/MetaCubeX/ClashX.Meta](https://github.com/MetaCubeX/ClashX.Meta) |
+| Karing | Windows / macOS / Android / iOS | [github.com/KaringX/karing](https://github.com/KaringX/karing) |
+| OpenClash | OpenWrt 路由器 | [github.com/vernesong/OpenClash](https://github.com/vernesong/OpenClash) |
+| Stash | macOS / iOS（闭源付费） | [stash.ws](https://stash.ws) |
+
+以上前 7 个均基于 Mihomo（Clash.Meta）内核、开源免费；Stash 为闭源付费客户端，可导入 Clash 系配置但不使用 Mihomo 内核。
 
 ## 节点来源
 https://github.com/Barabama/FreeNodes
