@@ -74,18 +74,20 @@ Barabama/FreeNodes 提供的 10 个 YAML 文件：
 
 ## 🙏 上游来源与特别致谢（Credits & Acknowledgements）
 
-本项目在免费节点数据整合方面使用了以下公开上游来源：
+本项目在免费节点数据整合方面使用了以下公开上游来源，仓库名均为超链接，可直接跳转：
 
-- [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes)
-- [735754647/Free-Nodes](https://github.com/735754647/Free-Nodes)
-- [Komeiji6/Clash-config](https://github.com/Komeiji6/Clash-config)
-- [Agumuzi/crhopper](https://github.com/Agumuzi/crhopper)
+| 上游仓库 | 作者 | 本项目引用的数据文件 |
+| --- | --- | --- |
+| [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes) | Barabama | [cfmem.yaml](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml) 等 10 个 YAML |
+| [735754647/Free-Nodes](https://github.com/735754647/Free-Nodes) | 735754647 | [clash.yaml](https://735754647.github.io/Free-Nodes/clash.yaml) |
+| [Komeiji6/Clash-config](https://github.com/Komeiji6/Clash-config) | Komeiji6 | [cmfa-merged-config.yaml](https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml) |
+| [Agumuzi/crhopper](https://github.com/Agumuzi/crhopper) | Agumuzi | [CR-Hopper.yaml](https://raw.githubusercontent.com/Agumuzi/crhopper/main/CR-Hopper.yaml) |
 
-感谢项目作者、维护者及所有节点数据贡献者，在公开节点收集、整理、更新和分享方面所作出的工作。
+感谢项目作者、维护者及所有节点数据贡献者，在公开节点收集、整理、更新和分享方面所作出的工作。如果这些源对你有帮助，建议到上面四个仓库点个 ⭐ Star，这是对维护者最直接的支持。
 
-本项目引用的上游数据文件包括：
+本项目引用的上游数据文件包括（均可点击查看原文）：
 
-`cfmem` · `clashmeta` · `clashnode` · `clashstair` · `datiya` · `freeclashnode` · `fxrj` · `nodev2ray` · `oneclash` · `yudou` · `freenodes-735`（clash.yaml） · `cmfa-merged`（cmfa-merged-config.yaml） · `cr-hopper`（CR-Hopper.yaml）
+[cfmem](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml) · [clashmeta](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml) · [clashnode](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashnode.yaml) · [clashstair](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashstair.yaml) · [datiya](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml) · [freeclashnode](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/freeclashnode.yaml) · [fxrj](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml) · [nodev2ray](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.yaml) · [oneclash](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/oneclash.yaml) · [yudou](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.yaml) · [freenodes-735](https://735754647.github.io/Free-Nodes/clash.yaml)（clash.yaml） · [cmfa-merged](https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml)（cmfa-merged-config.yaml） · [cr-hopper](https://raw.githubusercontent.com/Agumuzi/crhopper/main/CR-Hopper.yaml)（CR-Hopper.yaml）
 
 其中三个补充订阅源需单独说明：它们本身是完整的 Clash/Mihomo 配置（带自己的策略组、规则与 DNS 设定），本项目仅以 proxy-provider 形式取用其中的 `proxies` 列表，不复制、不改写其规则，也不声称对其节点质量或可用性负责。感谢 [735754647](https://github.com/735754647)、[Komeiji6](https://github.com/Komeiji6)、[Agumuzi](https://github.com/Agumuzi) 持续整理并公开这些节点数据。
 
