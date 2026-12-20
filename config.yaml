@@ -1,0 +1,200 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  fallback:
+  - https://1.1.1.1/dns-query
+  - https://8.8.8.8/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+    - 240.0.0.0/4
+proxy-providers:
+  cfmem:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml
+    path: ./providers/cfmem.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  clashmeta:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml
+    path: ./providers/clashmeta.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  clashnode:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashnode.yaml
+    path: ./providers/clashnode.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  clashstair:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashstair.yaml
+    path: ./providers/clashstair.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  datiya:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml
+    path: ./providers/datiya.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  freeclashnode:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/freeclashnode.yaml
+    path: ./providers/freeclashnode.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  fxrj:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml
+    path: ./providers/fxrj.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  nodev2ray:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.yaml
+    path: ./providers/nodev2ray.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  oneclash:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/oneclash.yaml
+    path: ./providers/oneclash.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+  yudou:
+    type: http
+    url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.yaml
+    path: ./providers/yudou.yaml
+    interval: 3600
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+proxy-groups:
+- name: 🚀 自动选择
+  type: url-test
+  use:
+  - cfmem
+  - clashmeta
+  - clashnode
+  - clashstair
+  - datiya
+  - freeclashnode
+  - fxrj
+  - nodev2ray
+  - oneclash
+  - yudou
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
+- name: 🌍 手动选择
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - DIRECT
+- name: YouTube
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 🌍 手动选择
+- name: Netflix
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 🌍 手动选择
+- name: Telegram
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 🌍 手动选择
+rules:
+- DOMAIN,localhost,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- DOMAIN-SUFFIX,youtube.com,YouTube
+- DOMAIN-SUFFIX,youtu.be,YouTube
+- DOMAIN-SUFFIX,googlevideo.com,YouTube
+- DOMAIN-SUFFIX,ytimg.com,YouTube
+- DOMAIN-SUFFIX,netflix.com,Netflix
+- DOMAIN-SUFFIX,netflix.net,Netflix
+- DOMAIN-SUFFIX,nflxvideo.net,Netflix
+- DOMAIN-SUFFIX,nflximg.net,Netflix
+- DOMAIN-SUFFIX,nflxso.net,Netflix
+- DOMAIN-SUFFIX,telegram.org,Telegram
+- DOMAIN-SUFFIX,t.me,Telegram
+- DOMAIN-SUFFIX,telegra.ph,Telegram
+- DOMAIN-SUFFIX,telegram.me,Telegram
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,🚀 自动选择
