@@ -11,6 +11,23 @@
 - 提供器健康检查每 5 分钟；自动选择组每 5 分钟测速。
 - 默认仅监听本机，`allow-lan: false`。
 
+## 订阅地址
+
+主用（raw，改动后最快生效，匿名可访问）：
+
+```
+https://raw.githubusercontent.com/HY-dome/mihomo-v2-bundle/main/config.yaml
+```
+
+备用（内容相同，raw 不可达时替换使用）：
+
+```
+https://cdn.jsdelivr.net/gh/HY-dome/mihomo-v2-bundle@main/config.yaml
+https://github.com/HY-dome/mihomo-v2-bundle/raw/main/config.yaml
+```
+
+三个地址返回的都是 `config.yaml` 原文（不是网页 HTML），客户端「订阅 / Profiles」里任选其一粘贴即可。仓库为公开仓库，无需 Token。注意 jsDelivr 有 CDN 缓存，更新配置后拉到的可能仍是旧版本，验证改动是否生效请用第一个 raw 地址。
+
 ## 导入步骤
 1. 安装支持 Mihomo 内核的客户端，常用客户端见下方「常用客户端」。
 2. 导入 `config.yaml`。
